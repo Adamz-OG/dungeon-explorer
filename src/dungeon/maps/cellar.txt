@@ -1,0 +1,4 @@
+Taille : 6
+Monstre B : 2,3
+Monstre D : 4,1
+Monstre F : 3,5

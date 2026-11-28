@@ -1,0 +1,5 @@
+Taille : 10
+Monstre A : 1,4 ; 8,6
+Monstre C : 3,1 ; 6,8
+Monstre E : 5,5
+Monstre H : 2,7 ; 7,2

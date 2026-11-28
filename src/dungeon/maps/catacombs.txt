@@ -1,0 +1,6 @@
+Taille : 15
+Monstre A : 2,9 ; 7,13 ; 12,4
+Monstre B : 5,2 ; 9,10
+Monstre D : 1,5 ; 13,12
+Monstre G : 6,7
+Monstre I : 3,12 ; 10,3
