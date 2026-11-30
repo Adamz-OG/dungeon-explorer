@@ -1,5 +1,7 @@
 # dungeon-explorer
 
+![Jeu d'exploration de donjon](docs/couverture.png)
+
 [![tests](https://github.com/Adamz-OG/dungeon-explorer/actions/workflows/tests.yml/badge.svg)](https://github.com/Adamz-OG/dungeon-explorer/actions/workflows/tests.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
 [![Licence MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
@@ -61,6 +63,11 @@ Le but du projet est d'en faire un vrai jeu, propre et vérifiable : des règles
 - **Cartes au format de l'énoncé**, vérifiées ligne par ligne (taille, lettres `A` à `J`, positions, entrée libre), et trois cartes originales de 6×6 à 15×15.
 - **Interface de l'énoncé** conservée (`lire_carte`, `grille_string`, `afficher_grille`, `deplacer_personnage`) au-dessus du nouveau moteur.
 - Script de **benchmark** reproductible.
+
+## Documents
+
+- [Rapport technique](docs/rapport-technique.pdf) : conception, implémentation, tests et mesures en détail.
+- [Rapport de projet](docs/rapport-de-projet.pdf) : le projet en deux pages.
 
 ## Installation
 
@@ -217,6 +224,7 @@ dungeon-explorer/
 │   └── maps/           # trois cartes originales : cellar, crypt, catacombs
 ├── tests/              # un fichier de tests par module
 ├── benchmarks/benchmark.py
+├── docs/               # rapports PDF et image de couverture
 ├── .github/workflows/tests.yml
 ├── pyproject.toml
 └── LICENSE
