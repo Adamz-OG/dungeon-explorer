@@ -134,7 +134,7 @@ def bundled_names() -> list[str]:
 
 def bundled_map(name: str) -> DungeonMap:
     """Load one of the maps shipped with the package."""
-    file = resources.files("dungeon").joinpath("maps", name + _MAP_SUFFIX)
+    file = resources.files("dungeon").joinpath("maps").joinpath(name + _MAP_SUFFIX)
     if not file.is_file():
         raise MapError(f"no bundled map named {name!r}")
     return parse_map(file.read_text(encoding="utf-8"), name)
